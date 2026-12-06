@@ -15,7 +15,7 @@ If your AI cannot open GitHub links, copy the matching prompt below and attach t
 | I want to make… | Start here | Example |
 | --- | --- | --- |
 | Furni | [Furni build prompt](furni/PROMPT.md) | [A two-tile radio with a working dial](furni/BUILD-SHEET.md) |
-| A playable NFT collection | [Collection build prompt](nft/PROMPT.md) | [Two otters with different traits](nft/TRAIT-SHEET.md) |
+| A playable NFT collection | [Full collection workflow and prompt](nft/COLLECTION.md) | [Two otters with different traits](nft/TRAIT-SHEET.md) |
 
 **Using AI?** Open your track's prompt, copy the block and fill in the brackets. Attach your references and the room-scale image above. Ask for the editable vector file as well as the preview.
 

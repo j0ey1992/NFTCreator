@@ -1,6 +1,6 @@
-# NFT collection build prompt
+# NFT character study
 
-Copy this into your AI or use it as your drawing brief. Start with a small representative batch.
+Use the [full collection workflow](COLLECTION.md) to build an entire collection. This brief is for an individual character study.
 
 ```text
 Adapt [collection name] into playable NFT Hotel characters. My sample IDs are [IDs]. Use the attached source image and complete metadata for each sample. For my original unminted collection, use my character sheet and sample IDs. Ask for missing references before drawing.
