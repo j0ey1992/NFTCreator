@@ -36,4 +36,6 @@ Use a 128 × 152 viewBox and align the feet to (64,129). Draw standing, walking,
 
 Compare any token with its original and full metadata. Studio counts assembled tokens and individual visual checks separately. Export becomes available when every declared token has its source and complete artwork. The review ZIP stores shared vectors once and includes exact recipes, metadata, original images and an offline comparison page. Open review.html after extracting it.
 
+The ZIP also includes exact-catalog.json. It preserves the token IDs and uses the hotel's version 11 trait packing, with a separate absent value for every field. It flags IDs or combinations that need an integration decision before they can be stored in an avatar appearance.
+
 Small packages attach directly. For larger packages, host the downloaded ZIP and submit its HTTPS link. The hotel verifies the exact file before approval. The artwork contains directional key poses. Room animation, ownership and publication follow hotel integration and testing.
