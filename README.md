@@ -21,6 +21,10 @@ If your AI cannot open GitHub links, copy the matching prompt below and attach t
 
 **Drawing it yourself?** Open the same prompt as an art brief. Duplicate the example sheet and replace its details with yours. Use your own shapes, colours and brand identity.
 
-**Ready for review?** Put your editable source, PNG previews and completed sheet in one folder. For a collection, also include the sample source images and full metadata. Compress the folder as a ZIP (up to 32 MB), create a shareable HTTPS download link and check that it opens while signed out. Once the hotel opens **Creator Studio** for submissions, choose your track, enter your brand and design name, paste the link and select the same ZIP. If the team requests changes, use **Revise submission** on your existing entry.
+**Ready for review?** Put your editable source, PNG previews and completed sheet in one folder. For a collection, also include the sample source images and full metadata. Compress the folder as a ZIP (up to 32 MB), create a shareable HTTPS download link and check that it opens while signed out. Open [Creator Studio](https://nfthotel.app/account/studio/), sign in with a saved hotel account, choose your track, enter your brand and design name, paste the link and select the same ZIP. If the team requests changes, use **Revise submission** on your existing entry.
+
+**Building on the homepage?** Open the [homepage builder](https://nfthotel.app/#creator-studio) and use your OpenAI project key to generate and preview the artwork. A generated ZIP attaches directly to your entry. You can also download it.
+
+**Entering a Rare competition?** Choose an open competition under the furni track. Read the brief, edition size and deadline before submitting. Each account gets one entry per competition. Managers select an approved winner after entries close.
 
 **How it reaches the game.** The hotel reviews the exact ZIP you selected. For approved designs the hotel team handles runtime integration, including furniture IDs, collision, states and layer order, or avatar trait mappings and poses. The team tests the result at room zoom before catalogue or collection release. Design approval and commercial terms are separate steps.
