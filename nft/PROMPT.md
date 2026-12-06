@@ -1,4 +1,4 @@
-﻿# NFT collection build prompt
+# NFT collection build prompt
 
 Copy this into your AI or use it as your drawing brief. Start with a small representative batch.
 

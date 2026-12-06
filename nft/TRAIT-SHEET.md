@@ -1,4 +1,4 @@
-﻿# NFT trait sheet
+# NFT trait sheet
 
 Duplicate this fictional example. Use the exact trait fields and values from your own collection. Include the original metadata files in the ZIP.
 

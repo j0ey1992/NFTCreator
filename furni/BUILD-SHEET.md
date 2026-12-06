@@ -1,4 +1,4 @@
-﻿# Furni build sheet
+# Furni build sheet
 
 Duplicate this example and replace each entry with yours. The radio is a worked brief. Your design can be any type of furnishing.
 

@@ -1,4 +1,4 @@
-﻿# Furni build prompt
+# Furni build prompt
 
 Copy this into your AI or use it as your drawing brief.
 
